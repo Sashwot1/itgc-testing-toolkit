@@ -1,0 +1,13 @@
+employee_id,username,name,department,role,status,mfa_enabled,last_login,disabled_date
+E1001,jsmith,John Smith,Finance,user,Active,Yes,2026-11-30,
+E1002,mlopez,Maria Lopez,Finance,user,Disabled,Yes,2026-10-10,2026-10-10
+E1003,achen,Amy Chen,IT,admin,Active,Yes,2026-12-01,
+E1004,dkim,Dave Kim,Sales,user,Active,Yes,2026-11-20,
+E1005,ebarton,Emily Barton,HR,user,Active,Yes,2026-11-01,
+E1006,rjones,Robert Jones,IT,user,Active,No,2026-11-28,
+E1007,lnguyen,Linh Nguyen,Finance,user,Disabled,Yes,2026-11-05,2026-11-12
+E1008,tbrown,Tom Brown,Operations,user,Active,Yes,2026-12-02,
+E1009,sgarcia,Sofia Garcia,Finance,user,Active,No,2026-11-29,
+E1010,kpatel,Kiran Patel,IT,admin,Active,Yes,2026-12-01,
+E1011,ewilson,Emma Wilson,Sales,user,Active,Yes,2026-11-27,
+E1012,bmartin,Ben Martin,Operations,user,Active,Yes,2026-11-30,
