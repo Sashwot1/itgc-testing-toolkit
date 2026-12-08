@@ -1,0 +1,9 @@
+deployment_id,system,ticket_id,deployed_by,deployment_date
+DEP2001,Billing System,CHG1001,kpatel,2026-11-04
+DEP2002,Billing System,CHG1002,achen,2026-11-07
+DEP2003,HR Portal,CHG1003,kpatel,2026-11-12
+DEP2004,General Ledger,CHG1004,achen,2026-11-15
+DEP2005,Customer Portal,CHG1005,kpatel,2026-11-19
+DEP2006,General Ledger,CHG1006,achen,2026-11-22
+DEP2007,General Ledger,,achen,2026-11-27
+DEP2008,Billing System,CHG1007,kpatel,2026-11-26
