@@ -1,0 +1,4 @@
+ticket_id,related_job_id,opened_date,status,description
+INC4001,BKP3002,2026-11-20,Resolved,Disk full on backup server
+INC4002,BKP3008,2026-11-22,Resolved,Network timeout during backup
+INC4003,,2026-11-23,Open,Password reset request
