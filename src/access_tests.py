@@ -46,6 +46,6 @@ print()
 print(no_mfa[["employee_id", "username", "name", "department", "role", "mfa_enabled"]])
 
 
-exceptions.to_csv("output/AC-01_excpetions.csv", index=False)
+exceptions.to_csv("output/AC-01_exceptions.csv", index=False)
 no_mfa.to_csv("output/AC-03_exceptions.csv", index=False)
 

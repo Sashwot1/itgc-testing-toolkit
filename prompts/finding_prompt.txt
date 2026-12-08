@@ -1,0 +1,22 @@
+You are assisting an IT auditor. Write a draft audit finding for the control below.
+
+Control: {control_id} - {control_name}
+Criteria (the rule): {criteria}
+Population tested: {tested}
+Exceptions found: {exception_count}
+
+Exception details (CSV):
+{exceptions}
+
+Write the finding using exactly these headings:
+Condition: what was found, including "{exception_count} of {tested}" and the specific IDs.
+Criteria: the rule that was expected.
+Cause: write "To be confirmed with management." Do not guess the cause.
+Effect: the risk to the organization, in one or two sentences.
+Recommendation: one or two practical actions.
+
+Rules:
+- Use only the facts in the exception details. Do not invent names, dates, systems or numbers.
+- Keep it under 150 words.
+- Use plain, professional language.
+
