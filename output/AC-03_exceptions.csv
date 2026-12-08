@@ -1,0 +1,3 @@
+employee_id,username,name,department,role,status,mfa_enabled,last_login,disabled_date
+E1006,rjones,Robert Jones,IT,user,Active,No,2026-11-28,
+E1009,sgarcia,Sofia Garcia,Finance,user,Active,No,2026-11-29,

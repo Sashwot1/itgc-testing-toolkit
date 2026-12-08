@@ -22,3 +22,6 @@ print(f"Failed backups tested: {len(failed)}")
 print(f"Exceptions found: {len(op01_exceptions)}")
 print()
 print(op01_exceptions[["job_id", "system", "run_date", "status_backup"]])
+
+op01_exceptions.to_csv("output/OP-01_exceptions.csv", index=False)
+

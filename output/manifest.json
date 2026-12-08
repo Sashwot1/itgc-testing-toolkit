@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-12-08T17:51:12.583302+00:00",
+  "algorithm": "SHA-256",
+  "files": {
+    "AC-01_excpetions.csv": "eda7ea033d43bee3e6a4e5168a3c046c5d465bbc1824422c7612c71a70345f29",
+    "AC-03_exceptions.csv": "dddc6b06305f34cf3d823f07556deada3e80aee057c2905893b40750bc6837f6",
+    "CM-01_exceptions.csv": "f979b1876998e8249a75574b2cca8f4da35529d63e5a219b3ad1310866803bb7",
+    "CM-02_exceptions.csv": "f9cfd4f47de3c49516e8943fc4418f644689bf4faa15522fcb75559995e1fa9b",
+    "OP-01_exceptions.csv": "7372a19168a1c8f6d3cbf95a64f291217cada77c2d76560dbbf0bcaace3e8ced"
+  }
+}

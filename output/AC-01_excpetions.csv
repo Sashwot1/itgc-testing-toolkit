@@ -1,0 +1,4 @@
+employee_id,name_hr,department_hr,termination_date,username,name_it,department_it,role,status,mfa_enabled,last_login,disabled_date,days_to_disable,reason,login_after_termination
+E1004,David Kim,Sales,2026-10-15,dkim,Dave Kim,Sales,user,Active,Yes,2026-11-20,,,Account still active after termination,True
+E1005,Emily Barton,HR,2026-11-02,ebarton,Emily Barton,HR,user,Active,Yes,2026-11-01,,,Account still active after termination,False
+E1007,Linh Nguyen,Finance,2026-11-06,lnguyen,Linh Nguyen,Finance,user,Disabled,Yes,2026-11-05,2026-11-12,6.0,Account disabled late,False

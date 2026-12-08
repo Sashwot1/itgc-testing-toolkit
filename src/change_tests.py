@@ -37,3 +37,7 @@ print(f"Tickets tested: {len(tickets)}")
 print(f"Exceptions found: {len(cm02_exceptions)}")
 print()
 print(cm02_exceptions[["ticket_id", "system", "requested_by", "developer", "approved_by"]])
+
+cm01_exceptions.to_csv("output/CM-01_exceptions.csv", index=False)
+cm02_exceptions.to_csv("output/CM-02_exceptions.csv", index=False)
+

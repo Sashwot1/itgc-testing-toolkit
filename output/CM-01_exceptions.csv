@@ -1,0 +1,4 @@
+deployment_id,system_deploy,ticket_id,deployed_by,deployment_date,system_ticket,description,requested_by,developer,approved_by,approval_date,reason
+DEP2002,Billing System,CHG1002,achen,2026-11-07,Billing System,Fix rounding error on invoices,sgarcia,achen,mwright,2026-11-08,Approved after deployment
+DEP2004,General Ledger,CHG1004,achen,2026-11-15,General Ledger,Update month-end report,jsmith,achen,,,Ticket was never approved
+DEP2007,General Ledger,,achen,2026-11-27,,,,,,,Deployed with no change ticket
